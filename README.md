@@ -93,14 +93,14 @@ The short statement is in [`RS_Declarations.pdf`](RS_Declarations.pdf) (source: 
 
 ## References
 
-- Aigner, D. J. (1973). Regression with a binary independent variable subject to errors of observation. *Journal of Econometrics*, 1(1), 49–59.
-- Clark, R. N., & Roush, T. L. (1984). Reflectance spectroscopy: Quantitative analysis techniques for remote sensing applications. *Journal of Geophysical Research*, 89(B7), 6329–6340.
-- Gadallah, F. L., Csillag, F., & Smith, E. J. M. (2000). Destriping multisensor imagery with moment matching. *International Journal of Remote Sensing*, 21(12), 2505–2511.
-- Hunt, G. R. (1977). Spectral signatures of particulate minerals in the visible and near infrared. *Geophysics*, 42(3), 501–513.
-- Jain, M. (2020). The benefits and pitfalls of using satellite data for causal inference. *Review of Environmental Economics and Policy*, 14(1), 157–169.
-- Kruse, F. A. (1988). Use of airborne imaging spectrometer data to map minerals associated with hydrothermally altered rocks in the northern Grapevine Mountains, Nevada and California. *Remote Sensing of Environment*, 24(1), 31–51.
-- Magendran, T., & Sanjeevi, S. (2014). Hyperion image analysis and linear spectral unmixing to evaluate the grades of iron ores in parts of Noamundi, Eastern India. *International Journal of Applied Earth Observation and Geoinformation*, 26, 413–426.
-- Otsu, N. (1979). A threshold selection method from gray-level histograms. *IEEE Transactions on Systems, Man, and Cybernetics*, 9(1), 62–66.
-- MoEF&CC effects upward revision in NPV, with certain exemptions. (2022, January 21). *The Hitavada*.
-- Pearlman, J. S., Barry, P. S., Segal, C. C., Shepanski, J., Beiso, D., & Carman, S. L. (2003). Hyperion, a space-based imaging spectrometer. *IEEE Transactions on Geoscience and Remote Sensing*, 41(6), 1160–1173.
-- Tata Steel. (2026). *Half-yearly environmental clearance compliance report, Noamundi Iron Mine, October 2025 to March 2026*.
+- Aigner, D. J. (1973). Regression with a binary independent variable subject to errors of observation. *Journal of Econometrics*, 1(1), 49–59. [https://doi.org/10.1016/0304-4076(73)90005-5](https://doi.org/10.1016/0304-4076%2873%2990005-5)
+- Clark, R. N., & Roush, T. L. (1984). Reflectance spectroscopy: Quantitative analysis techniques for remote sensing applications. *Journal of Geophysical Research*, 89(B7), 6329–6340. [https://doi.org/10.1029/JB089iB07p06329](https://doi.org/10.1029/JB089iB07p06329)
+- Gadallah, F. L., Csillag, F., & Smith, E. J. M. (2000). Destriping multisensor imagery with moment matching. *International Journal of Remote Sensing*, 21(12), 2505–2511. [https://doi.org/10.1080/01431160050030592](https://doi.org/10.1080/01431160050030592)
+- Hunt, G. R. (1977). Spectral signatures of particulate minerals in the visible and near infrared. *Geophysics*, 42(3), 501–513. [https://doi.org/10.1190/1.1440721](https://doi.org/10.1190/1.1440721)
+- Jain, M. (2020). The benefits and pitfalls of using satellite data for causal inference. *Review of Environmental Economics and Policy*, 14(1), 157–169. [https://doi.org/10.1093/reep/rez023](https://doi.org/10.1093/reep/rez023)
+- Kruse, F. A. (1988). Use of airborne imaging spectrometer data to map minerals associated with hydrothermally altered rocks in the northern Grapevine Mountains, Nevada and California. *Remote Sensing of Environment*, 24(1), 31–51. [https://doi.org/10.1016/0034-4257(88)90004-1](https://doi.org/10.1016/0034-4257%2888%2990004-1)
+- Magendran, T., & Sanjeevi, S. (2014). Hyperion image analysis and linear spectral unmixing to evaluate the grades of iron ores in parts of Noamundi, Eastern India. *International Journal of Applied Earth Observation and Geoinformation*, 26, 413–426. [https://doi.org/10.1016/j.jag.2013.09.004](https://doi.org/10.1016/j.jag.2013.09.004)
+- Otsu, N. (1979). A threshold selection method from gray-level histograms. *IEEE Transactions on Systems, Man, and Cybernetics*, 9(1), 62–66. [https://doi.org/10.1109/TSMC.1979.4310076](https://doi.org/10.1109/TSMC.1979.4310076)
+- MoEF&CC effects upward revision in NPV, with certain exemptions. (2022, January 21). *The Hitavada*. [thehitavada.com](https://www.thehitavada.com/Encyc/2022/1/21/MoEF-CC-effects-upward-revision-in-NPV-with-certain-exemptions.html)
+- Pearlman, J. S., Barry, P. S., Segal, C. C., Shepanski, J., Beiso, D., & Carman, S. L. (2003). Hyperion, a space-based imaging spectrometer. *IEEE Transactions on Geoscience and Remote Sensing*, 41(6), 1160–1173. [https://doi.org/10.1109/TGRS.2003.815018](https://doi.org/10.1109/TGRS.2003.815018)
+- Tata Steel. (2026). *Half-yearly environmental clearance compliance report, Noamundi Iron Mine, October 2025 to March 2026*. [tatasteel.com (PDF)](https://www.tatasteel.com/media/25891/nim-ec-compliance-oct25-to-mar26.pdf)

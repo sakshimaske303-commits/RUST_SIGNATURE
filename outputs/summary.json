@@ -1,0 +1,17 @@
+{
+  "aoi_km2": 25.65,
+  "ndvi_threshold_otsu": 0.008,
+  "ferric_threshold": 0.0,
+  "area_km2": {
+    "Vegetation": 18.32,
+    "Bare ground with iron-oxide absorption": 6.42,
+    "Bare ground without clear iron-oxide absorption": 0.91
+  },
+  "working_area_pixels": 1516,
+  "ferric_median_working_areas": 0.0475,
+  "ferric_median_bare_outside_working_areas": 0.0491,
+  "share_iron_class_in_working_areas": 0.675,
+  "share_iron_class_rest_of_aoi": 0.226,
+  "ferric_median_vegetation": -0.0186,
+  "ferric_vs_ndvi_r": -0.803
+}

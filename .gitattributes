@@ -1,0 +1,4 @@
+*.html linguist-generated
+*.tif binary
+*.png binary
+*.pdf binary

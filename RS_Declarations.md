@@ -2,7 +2,7 @@
 
 **Rust Signature: iron-oxide mapping at Noamundi with EO-1 Hyperion**
 
-Sakshi D. Maske · Independent Geospatial Researcher · ORCID [0009-0002-5683-5966](https://orcid.org/0009-0002-5683-5966)
+Sakshi D. Maske · ORCID [0009-0002-5683-5966](https://orcid.org/0009-0002-5683-5966)
 
 Short case study, rebuilt October 2026 · Code: [github.com/sakshimaske303-commits/RUST_SIGNATURE](https://github.com/sakshimaske303-commits/RUST_SIGNATURE)
 
