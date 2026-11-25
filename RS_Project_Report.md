@@ -1,6 +1,6 @@
 # Rust Signature: iron-oxide mapping at Noamundi with EO-1 Hyperion
 
-A short case study. I take one EO-1 Hyperion scene (16 April 2011) over the Noamundi iron-ore mine in Jharkhand, India, and ask a simple question: does the ferric-iron absorption near 900 nm show up where the mine is? I then ask what such a measure can do for a regulator, whose check on the mine's land use rests on maps the operator prepares, and what the measured footprint is worth at the state's own forest price.
+A short case study. I took one EO-1 Hyperion scene (16 April 2011) over the Noamundi iron-ore mine in Jharkhand, India, and asked whether the ferric-iron absorption near 900 nm shows up where the mine is. Then I asked two more things. What can such a measure do for a regulator, when its check on the mine's land use rests on maps the operator prepares? And what is the measured footprint worth at the state's own forest price?
 
 ![poster](outputs/rust_signature_poster.png)
 
@@ -9,15 +9,15 @@ A short case study. I take one EO-1 Hyperion scene (16 April 2011) over the Noam
 1. **Data.** Hyperion scene of 16 April 2011 from Google Earth Engine (`EO1/HYPERION`), clipped to a 3 km radius around the workings (`scripts/00_gee_export.js`). The scene edge cuts off the eastern part of the circle, so 25.65 km² is analysed.
 2. **Radiance.** Earth Engine stores Hyperion as scaled integers, so I divide by 40 (VNIR, B008–B057) and by 80 (SWIR, B077–B224) to get radiance.
 3. **Band clean-up.** I drop the water-vapour and CO₂ bands (1115–1145, 1340–1470, 1790–1970, 1995–2020 nm), the SWIR bands that repeat the end of the VNIR range, and bands that are empty or drop out. 157 of 198 bands remain. Vertical detector stripes are evened out by matching each column's mean and spread to the band's (moment matching).
-4. **Relative reflectance.** I use IARR (Kruse, 1988): each pixel's radiance divided by the scene-mean radiance in that band. It is simple and needs no atmospheric model, but the result is relative to this scene.
+4. **Relative reflectance.** I use IARR (Kruse, 1988), which divides each pixel's radiance by the scene-mean radiance in that band. It is simple and needs no atmospheric model, but the result is relative to this scene.
 5. **Indices.**
    - NDVI from red (640–680 nm) and NIR (820–880 nm) radiance.
-   - Ferric-iron band depth: 1 − centre / continuum. The centre is 860–910 nm and the straight-line continuum runs between 740–780 nm and 990–1030 nm.
+   - Ferric-iron band depth, calculated as 1 − centre / continuum. The centre is 860–910 nm and the straight-line continuum runs between 740–780 nm and 990–1030 nm.
 6. **Classes.**
-   - Vegetation: NDVI above an Otsu threshold.
-   - Bare ground with iron-oxide absorption: ferric band depth > 0, i.e. a dip deeper than the scene average.
-   - Bare ground without clear absorption: the rest.
-7. **Check against the mine.** I compare the classes with the three working areas listed by corner coordinates in the Indian Bureau of Mines inspection report for the mine: Hill 3&4, Hill 5&6 and the Western Pit.
+   - Vegetation, where NDVI is above an Otsu threshold.
+   - Bare ground with iron-oxide absorption, where ferric band depth is above 0. This means a dip deeper than the scene average.
+   - Bare ground without clear absorption, which is the rest.
+7. **Check against the mine.** I compare the classes with the three working areas listed by corner coordinates in the Indian Bureau of Mines inspection report for the mine. These are Hill 3&4, Hill 5&6 and the Western Pit.
 
 I run the whole analysis with one command, `python run_all.py`, on the exported tif in this folder.
 
@@ -46,14 +46,14 @@ I run the whole analysis with one command, `python run_all.py`, on the exported 
 
 ## Policy context: a monitoring condition
 
-- **The clearance asks for this measurement.** The mine's environmental clearance of 10 June 2013 (J-11015/104/2011-IA.II(M), specific condition 33) requires "digital processing of the entire lease area using remote sensing technique" once in three years. The clearance of 6 September 2021 asks for a land use and land cover map of the lease once in five years. The operator has to prepare these maps. In its compliance report for October 2025 to March 2026, the reply names the private agency that makes them and encloses the map as an annexure; the reply itself states no imagery date or resolution.
+- **The clearance asks for this measurement.** The mine's environmental clearance of 10 June 2013 (J-11015/104/2011-IA.II(M), specific condition 33) requires "digital processing of the entire lease area using remote sensing technique" once in three years. The clearance of 6 September 2021 asks for a land use and land cover map of the lease once in five years. The operator has to prepare these maps. In its compliance report for October 2025 to March 2026, the reply names the private agency that makes them and encloses the map as an annexure. The reply itself gives no imagery date or resolution.
 - **A record the regulated firm produces.** The lease covers 1,160.06 ha, of which 762.42 ha is forest land (same report). The map that shows whether this land is worked and reclaimed as approved is prepared by the operator and reported in its own compliance report. That is self-reported compliance, and the regulator has to verify what the firm reports.
 - **What a public check adds.** Free archive imagery, code anyone can rerun, and a benchmark taken from the regulator's own inspection report. This study shows that such a check can confirm where the ground is open. At 30 m it cannot say which pit is active, or whether a dump has been reclaimed to the standard the closure plan sets.
 - **A baseline before the condition.** The scene is from April 2011, two years before the 2013 condition. The same measure on a recent image would turn a footprint into a change, which is what a monitoring condition is meant to track.
 
 ## The footprint at the state's own forest price
 
-India charges a one-off Net Present Value (NPV) for each hectare of forest land diverted to non-forest use; it is paid into the compensatory afforestation fund. Applied to the measured bare ground, the schedule gives an order of magnitude, not a bill.
+India charges a one-off Net Present Value (NPV) for each hectare of forest land diverted to non-forest use, and it is paid into the compensatory afforestation fund. Applied to the measured bare ground, the schedule gives an order of magnitude, not a bill.
 
 | NPV rate used | Rs lakh per ha | 7.33 km² (733 ha), Rs crore |
 |---|---|---|
@@ -62,15 +62,15 @@ India charges a one-off Net Present Value (NPV) for each hectare of forest land 
 
 Rates after the revision reported in January 2022, which raised the earlier schedule by a factor of 1.53.
 
-- **What the number is.** A national schedule set by forest class and canopy density. It is a transferred value: a hectare of sal forest in West Singhbhum is charged the same as any other hectare of that class and density, whatever the people around it use it for.
+- **What the number is.** A national schedule set by forest class and canopy density. It is a transferred value. A hectare of sal forest in West Singhbhum is charged the same as any other hectare of that class and density, whatever the people around it use it for.
 - **What it is not.** A figure for this lease. The 3 km window is not the lease boundary, which is not public as a map, and part of the bare ground was diverted long before 2011 or was never forest.
-- **What would value it properly.** A site-specific value for the forest the mine replaced: a stated-preference survey, such as a choice experiment with the households that use the forest, for the services the national schedule averages away. The satellite measure supplies the quantity; the price has to come from valuation, and that is where most of the uncertainty in the range sits.
+- **What would value it properly.** A site-specific value for the forest the mine replaced. That would need a stated-preference survey, such as a choice experiment with the households that use the forest, for the services the national schedule averages away. The satellite measure gives the quantity. The price has to come from valuation, and most of the uncertainty in the range sits there.
 
 ## Reading the indicator as a variable
 
 If the iron-oxide class were used as a regressor, for example mining disturbance in a study of forest livelihoods, the structure of its error would matter more than its accuracy.
 
-- **The error is not classical.** A misclassified 0/1 indicator cannot have an error independent of the truth: a disturbed pixel can only be missed and an undisturbed one only falsely flagged (Aigner, 1973). Here the error also moves with vegetation cover: band depth and NDVI correlate at r = −0.80.
+- **The error is not classical.** A misclassified 0/1 indicator cannot have an error independent of the truth. A disturbed pixel can only be missed, and an undisturbed one can only be falsely flagged (Aigner, 1973). Here the error also moves with vegetation cover, since band depth and NDVI correlate at r = −0.80.
 - **The 23% is not a false-positive rate.** Much of the ground outside the three boxes is real mine ground that the inspection report does not list, so the benchmark measures agreement, not error.
 - **So the bias has no safe direction.** Classical error pulls an estimate toward zero. If the error is tied to vegetation, and vegetation also affects the outcome being studied, the bias can go either way.
 - **What would fix it.** A validation sample with known status, such as surveyed workings, to estimate the misclassification rates and correct for them. Jain (2020) makes the same point for satellite data in causal studies.
