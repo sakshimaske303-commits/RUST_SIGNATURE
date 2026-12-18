@@ -1,0 +1,25 @@
+{
+  "random_placement": {
+    "bare": {
+      "observed": 0.693,
+      "random_mean": 0.267,
+      "random_95th_percentile": 0.527,
+      "p_one_sided": 0.0034
+    },
+    "ferric_class": {
+      "observed": 0.428,
+      "random_mean": 0.145,
+      "random_95th_percentile": 0.332,
+      "p_one_sided": 0.0066
+    },
+    "draws": 5000
+  },
+  "first_version_method": {
+    "share_bare_ground_passing_threshold_0": 0.865,
+    "share_passing_if_reference_is_bare_mean": 0.53,
+    "passing_given_bare_in_vs_out_bare_reference": [
+      0.743,
+      0.492
+    ]
+  }
+}

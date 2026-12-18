@@ -1,17 +1,46 @@
 {
   "aoi_km2": 25.65,
-  "ndvi_threshold_otsu": 0.008,
-  "ferric_threshold": 0.0,
+  "bands_kept": 157,
+  "ndvi_threshold_otsu": 0.195,
+  "ferric_threshold_vegetation_p95": 0.0967,
   "area_km2": {
-    "Vegetation": 18.32,
-    "Bare ground with iron-oxide absorption": 6.42,
-    "Bare ground without clear iron-oxide absorption": 0.91
+    "Vegetation": 19.66,
+    "Bare ground with ferric-type absorption": 2.98,
+    "Bare ground without clear absorption": 3.01
   },
+  "bare_km2": 5.99,
   "working_area_pixels": 1516,
-  "ferric_median_working_areas": 0.0475,
-  "ferric_median_bare_outside_working_areas": 0.0491,
-  "share_iron_class_in_working_areas": 0.675,
-  "share_iron_class_rest_of_aoi": 0.226,
-  "ferric_median_vegetation": -0.0186,
-  "ferric_vs_ndvi_r": -0.803
+  "working_area_pixels_each": {
+    "Hill 3&4": 228,
+    "Hill 5&6": 888,
+    "Western Pit": 400
+  },
+  "share_bare_in_working_areas": 0.693,
+  "share_bare_rest_of_aoi": 0.208,
+  "share_ferric_class_in_working_areas": 0.428,
+  "share_ferric_class_rest_of_aoi": 0.099,
+  "share_ferric_given_bare_in_working_areas": 0.618,
+  "share_ferric_given_bare_rest_of_aoi": 0.475,
+  "ferric_median_vegetation": -0.0003,
+  "ferric_median_bare": 0.0962,
+  "ferric_median_bare_working_areas": 0.1148,
+  "ferric_median_bare_rest_of_aoi": 0.0922,
+  "within_bare_working_area_effect_ndvi_held": -0.0076,
+  "within_bare_ndvi_slope": -0.8417,
+  "ferric_vs_ndvi_r_bare": -0.583,
+  "per_area": {
+    "Hill 3&4": {
+      "share_bare": 0.763,
+      "share_ferric_class": 0.307
+    },
+    "Hill 5&6": {
+      "share_bare": 0.783,
+      "share_ferric_class": 0.521
+    },
+    "Western Pit": {
+      "share_bare": 0.455,
+      "share_ferric_class": 0.29
+    }
+  },
+  "median_swir_join_factor": 0.942
 }

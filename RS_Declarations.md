@@ -1,27 +1,28 @@
 # RUST SIGNATURE: Declarations
 
-**Rust Signature: iron-oxide mapping at Noamundi with EO-1 Hyperion**
+**Rust Signature: the Noamundi mine footprint and its iron-oxide absorption, from EO-1 Hyperion**
 
 Sakshi D. Maske · ORCID [0009-0002-5683-5966](https://orcid.org/0009-0002-5683-5966)
 
-Short case study, rebuilt October 2026 · Code: [github.com/sakshimaske303-commits/RUST_SIGNATURE](https://github.com/sakshimaske303-commits/RUST_SIGNATURE)
+Short case study, rebuilt October 2026 and revised December 2026 · Code: [github.com/sakshimaske303-commits/RUST_SIGNATURE](https://github.com/sakshimaske303-commits/RUST_SIGNATURE)
 
 ## In brief
 
-- One EO-1 Hyperion scene (16 April 2011) over the Noamundi iron-ore mine, Jharkhand, analysed over 25.65 km².
-- Bare ground shows a clear absorption trough near 880–900 nm, the shape expected for ferric iron; vegetation shows none.
-- 68% of pixels inside the three listed mine working areas fall in the iron-oxide class, against 23% in the rest of the area.
-- At 30 m the listed pits cannot be told apart from the surrounding benches and dumps (median band depth 0.048 against 0.049).
-- The mine's clearance already requires satellite mapping of the lease; this measure is a public, rerunnable check on the part of that record a satellite can see.
-- At India's forest NPV rates the 7.33 km² of bare ground in the window corresponds to Rs 49–117 crore, an order of magnitude rather than a figure for the lease.
+- One EO-1 Hyperion scene (16 April 2011) over the Noamundi iron-ore mine, Jharkhand, analysed over 25.65 km² as apparent reflectance.
+- 69% of the pixels in the three working areas listed by the Indian Bureau of Mines (inspection of 16 July 2024) are bare, against 21% in the rest of the area. Rectangles placed at random do as well in fewer than 1 draw in 250.
+- Bare ground shows an absorption near 880 nm, where hematite and goethite absorb, and vegetation does not (median band depth 0.096 against 0.000).
+- Within bare ground, and with NDVI held fixed, the working areas are no deeper than the rest, so at 30 m the map shows iron-bearing open ground, not individual pits.
+- The mine's clearance already requires satellite mapping of the lease. This measure is a public, rerunnable check on the part of that record a satellite can see.
+- At India's forest NPV rates for sal forest the 5.99 km² of bare ground in the window corresponds to Rs 57–96 crore, an order of magnitude rather than a figure for the lease.
+- The December 2026 revision corrected the band wavelengths, replaced a scene-mean reference that made almost any bare pixel look iron-bearing, and corrected the forest class in the NPV range. The earlier headline numbers are withdrawn.
 
 ## What kind of work this is
 
-This is a short methods case study, not a peer-reviewed paper or a preprint. It uses one date, 30 m pixels and no field or laboratory spectra, so its iron-oxide class means "bare ground with an iron-oxide absorption" and is not a map of ore grade. Because the relative reflectance is computed against the scene mean, and the scene is mostly forest, part of the "deeper than average" signal simply reflects less vegetation (ferric depth and NDVI correlate at r = −0.80).
+This is a short methods case study, not a peer-reviewed paper or a preprint. It uses one date, 30 m pixels, no atmospheric correction and no field or laboratory spectra, so its class means "bare ground with an absorption near 880 nm" and is not a map of ore grade.
 
 ## Sources and reuse
 
-The Hyperion scene is from the USGS EO-1 archive, accessed through Google Earth Engine (`EO1/HYPERION`). The three working areas are taken from the corner coordinates in the Indian Bureau of Mines inspection report for the mine, and their rectangles are therefore approximate. The exported scene is in the repository, and `python run_all.py` reproduces every number in `outputs/summary.json` and every figure and map.
+The Hyperion scene is from the USGS EO-1 archive, accessed through Google Earth Engine (`EO1/HYPERION`). The three working areas are the latitude and longitude ranges in the Indian Bureau of Mines inspection report of 16 July 2024, so their rectangles are approximate and thirteen years later than the scene. The exported scene is in the repository, and `python run_all.py` reproduces every number in `outputs/summary.json` and `outputs/checks.json` and every figure and map.
 
 ## Author, funding and interests
 
